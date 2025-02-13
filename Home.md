@@ -59,9 +59,13 @@ Para más detalles sobre el código utilizado, visita el repositorio de GitHub:
 ---
 
 ## **Referencias**
+- McKinney, W. (2017). Python for Data Analysis. O'Reilly Media.
+- Pedregosa, F., et al. (2011). Scikit-learn: Machine Learning in Python.
 - Documentación de Pandas: [https://pandas.pydata.org/docs/](https://pandas.pydata.org/docs/)
 - Documentación de Seaborn: [https://seaborn.pydata.org/](https://seaborn.pydata.org/)
 - Documentación de Scikit-Learn: [https://scikit-learn.org/stable/](https://scikit-learn.org/stable/)
+
+
 
 ---
 
